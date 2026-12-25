@@ -70,10 +70,7 @@ export default function LectureViewer({ lecture, onNavigate, onBackToLibrary }: 
             <ExternalLink className="h-4 w-4" aria-hidden />
             فتح في نافذة مستقلة
           </a>
-          <a href={lecture.file} download className="btn-outline !px-4 !py-2">
-            <Download className="h-4 w-4" aria-hidden />
-            تحميل
-          </a>
+         
         </div>
       </div>
 
