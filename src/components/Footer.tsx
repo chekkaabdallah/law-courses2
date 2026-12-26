@@ -47,8 +47,8 @@ export default function Footer() {
           <h3 className="mb-3 text-sm font-extrabold uppercase tracking-wide text-gold-500">
             إعداد وتقديم
           </h3>
-          <p className="text-sm font-bold text-white">الأستاذ الدكتور شكة عبد الله</p>
-          <p className="mt-1 text-sm text-ink-200">سنة أولى جذع مشترك — علوم اقتصادية وتجارية</p>
+          <p className="text-sm font-bold text-white">الدكتور شكة عبد الله</p>
+          <p className="mt-1 text-sm text-ink-200">سنة أولى جذع مشترك — علوم اقتصادية وتجارية وعلوم التسيير</p>
         </div>
       </div>
 
